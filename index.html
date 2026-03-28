@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>FİLM DÜNYASI</title>
+    <!--
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: darkblue;
+            color: white;
+        } 
+        header {
+            padding: 15px 30px;
+            background-color: black;
+        }
+        /*yazdigim soze biraz stil veririk*/
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+        /* arxa fon ucun duzelisler edib gozellesdiririk*/
+
+        .film {
+            height: 90vh;
+            background-image: url("https://i.pinimg.com/1200x/e9/7c/37/e97c37166e06e49c0d1239ca17b32720.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .film1 {
+            background-color: darkblue;
+            padding: 25px;
+            max-width: 400px;
+        }
+
+        .film1 h2 {
+            margin-top: 0;
+            font-size: 30px;
+        }
+
+        .film1 p {
+            font-size: 20px;
+        }
+
+        
+        .ireli {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+
+        }
+
+        .ireli input {
+         padding: 10px;
+         flex: 1;
+         border: 1px solid black;
+        font-size: 16px;
+        outline: none;
+        }
+        /* qetdiyyat; tesdiqlemek ucun buttonun xususiyyetlerini yaziriq burda*/
+        .ireli button {
+         padding: 10px 20px;
+         background-color: darkred;
+         color: white;
+        }
+    </style>
+-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎬 Film xəzinəsi</h1>
+    </header>
+
+    <div class="film">
+        <div class="film1">
+            <h2>Film izləməyə başlayaq popcornu hazırla həzz al</h2>
+            <p>Əvvəla qeydiyyatdan keçək</p>
+            <div class="ireli">
+                <form action="/istifadeci" method="POST" id="form">
+                    <input type="text" id="email" name="email" placeholder="emailinizi yazin">
+                    <input type="password" id="password" name="password" placeholder="sifrenizi daxil edin">
+                    <button type="button" onclick="yoxla()">təsdiqlə</button>
+                </form>
+                <p id="geri"></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

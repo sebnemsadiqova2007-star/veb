@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Filmlər</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-image: url(https://i.pinimg.com/1200x/6e/91/04/6e91046a1d63cfda1a25f38218f6635c.jpg);
+            background-size: cover;
+            background-position: center;
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: black;
+            padding: 15px 30px;
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .film {
+            flex: 1; /* yuxarı header-dən sonra qalan sahəni tutur */
+            display: flex;
+            justify-content: center; /* üfüqi mərkəz */
+            align-items: center;     /* şaquli mərkəz */
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .film input {
+            padding: 12px 20px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            width: 300px;
+            max-width: 80%;
+        }
+
+        .film button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background-color: darkred;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 Film Dünyası</h1>
+</header>
+
+<div class="film">
+    <input type="text" placeholder="Film axtar">
+    <button>Axtar</button>
+</div>
+
+</body>
+</html>

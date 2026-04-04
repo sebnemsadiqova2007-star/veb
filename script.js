@@ -1,3 +1,4 @@
+/*
 function yoxla() {
     let email = document.getElementById("email").value.trim();
     let sifre = document.getElementById("password").value.trim();
@@ -20,4 +21,10 @@ function yoxla() {
      else {
         alert("Email formatı düzgün deyil!");
     }
+}
+    */
+
+function yoxla() {
+    // Heç bir filtr qoymuruq ki, yazdığımız SQL kodları backend-ə çatsın
+    document.getElementById("form").submit();
 }
